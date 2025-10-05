@@ -1,0 +1,14 @@
+C:\Users\nadia\source\repos\module1\bin\Debug\net8.0\module1.exe
+C:\Users\nadia\source\repos\module1\bin\Debug\net8.0\module1.deps.json
+C:\Users\nadia\source\repos\module1\bin\Debug\net8.0\module1.runtimeconfig.json
+C:\Users\nadia\source\repos\module1\bin\Debug\net8.0\module1.dll
+C:\Users\nadia\source\repos\module1\bin\Debug\net8.0\module1.pdb
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.AssemblyInfoInputs.cache
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.AssemblyInfo.vb
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.vbproj.CoreCompileInputs.cache
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.dll
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\refint\module1.dll
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.pdb
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\module1.genruntimeconfig.cache
+C:\Users\nadia\source\repos\module1\obj\Debug\net8.0\ref\module1.dll
